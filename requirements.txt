@@ -1,0 +1,13 @@
+opencv-python
+djitellopy
+tensorflow
+numpy
+pandas
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pathlib
+uuid
+httpx
+apscheduler
